@@ -1,0 +1,401 @@
+ticket_id,account_id,issue_type,resolution_hours,csat_score,sla_breach_flag
+TKT-9000,ACC-1242,Permissions / Seats,23.1,1.0,0
+TKT-9001,ACC-1122,Billing,5.0,3.0,0
+TKT-9002,ACC-1117,Onboarding,34.7,3.0,0
+TKT-9003,ACC-1231,Permissions / Seats,37.0,1.0,0
+TKT-9004,ACC-1009,Permissions / Seats,6.0,,0
+TKT-9005,ACC-1119,Permissions / Seats,2.6,1.0,0
+TKT-9006,ACC-1187,Bug / Technical,4.2,4.0,0
+TKT-9007,ACC-1128,Permissions / Seats,87.3,4.0,1
+TKT-9008,ACC-1217,Billing,5.1,5.0,0
+TKT-9009,ACC-1221,Bug / Technical,4.1,4.0,0
+TKT-9010,ACC-1084,Billing,2.9,5.0,0
+TKT-9011,ACC-1204,Onboarding,1.4,3.0,0
+TKT-9012,ACC-1060,Permissions / Seats,2.0,3.0,0
+TKT-9013,ACC-1059,Permissions / Seats,82.7,4.0,1
+TKT-9014,ACC-1244,Permissions / Seats,0.3,4.0,0
+TKT-9015,ACC-1003,Billing,16.5,4.0,0
+TKT-9016,ACC-1088,Permissions / Seats,2.8,2.0,0
+TKT-9017,ACC-1157,Onboarding,20.2,2.0,0
+TKT-9018,ACC-1103,Bug / Technical,3.7,3.0,0
+TKT-9019,ACC-1211,Billing,46.6,1.0,0
+TKT-9020,ACC-1062,Billing,61.0,3.0,1
+TKT-9021,ACC-1138,Permissions / Seats,33.0,1.0,0
+TKT-9022,ACC-1031,Bug / Technical,22.3,4.0,0
+TKT-9023,ACC-1052,Onboarding,28.9,4.0,0
+TKT-9024,ACC-1043,Permissions / Seats,18.2,4.0,0
+TKT-9025,ACC-1185,Bug / Technical,10.5,4.0,0
+TKT-9026,ACC-1050,Billing,2.5,1.0,0
+TKT-9027,ACC-1167,Bug / Technical,31.2,1.0,0
+TKT-9028,ACC-1086,Billing,25.3,4.0,0
+TKT-9029,ACC-1141,Billing,6.3,5.0,0
+TKT-9030,ACC-1218,Permissions / Seats,16.8,4.0,0
+TKT-9031,ACC-1215,Bug / Technical,0.3,4.0,0
+TKT-9032,ACC-1002,Onboarding,15.2,4.0,0
+TKT-9033,ACC-1196,Onboarding,10.3,4.0,0
+TKT-9034,ACC-1238,Onboarding,1.3,4.0,0
+TKT-9035,ACC-1166,Onboarding,0.2,4.0,0
+TKT-9036,ACC-1046,Billing,8.3,1.0,0
+TKT-9037,ACC-1166,Onboarding,47.5,1.0,0
+TKT-9038,ACC-1159,Permissions / Seats,69.5,3.0,1
+TKT-9039,ACC-1165,Billing,96.4,4.0,1
+TKT-9040,ACC-1107,Billing,31.1,5.0,0
+TKT-9041,ACC-1131,Onboarding,28.5,3.0,0
+TKT-9042,ACC-1162,Permissions / Seats,5.6,3.0,0
+TKT-9043,ACC-1115,Bug / Technical,1.3,5.0,0
+TKT-9044,ACC-1193,Permissions / Seats,45.8,2.0,0
+TKT-9045,ACC-1177,Billing,103.6,5.0,1
+TKT-9046,ACC-1075,Onboarding,13.7,2.0,0
+TKT-9047,ACC-1152,Permissions / Seats,12.3,3.0,0
+TKT-9048,ACC-1189,Bug / Technical,10.9,3.0,0
+TKT-9049,ACC-1122,Onboarding,5.4,3.0,0
+TKT-9050,ACC-1178,Billing,19.3,1.0,0
+TKT-9051,ACC-1031,Onboarding,51.6,2.0,1
+TKT-9052,ACC-1096,Onboarding,9.9,3.0,0
+TKT-9053,ACC-1175,Permissions / Seats,0.5,3.0,0
+TKT-9054,ACC-1223,Billing,31.5,5.0,0
+TKT-9055,ACC-1161,Bug / Technical,31.4,1.0,0
+TKT-9056,ACC-1165,Onboarding,57.6,3.0,1
+TKT-9057,ACC-1085,Permissions / Seats,77.6,1.0,1
+TKT-9058,ACC-1175,Billing,44.8,,0
+TKT-9059,ACC-1089,Onboarding,10.6,5.0,0
+TKT-9060,ACC-1013,Permissions / Seats,8.0,,0
+TKT-9061,ACC-1061,Onboarding,7.4,,0
+TKT-9062,ACC-1152,Bug / Technical,4.4,3.0,0
+TKT-9063,ACC-1240,Billing,12.9,4.0,0
+TKT-9064,ACC-1123,Bug / Technical,43.2,3.0,0
+TKT-9065,ACC-1215,Billing,18.1,5.0,0
+TKT-9066,ACC-1194,Billing,4.4,3.0,0
+TKT-9067,ACC-1140,Bug / Technical,0.3,3.0,0
+TKT-9068,ACC-1201,Billing,5.7,,0
+TKT-9069,ACC-1100,Billing,31.7,5.0,0
+TKT-9070,ACC-1110,Onboarding,14.3,,0
+TKT-9071,ACC-1184,Billing,6.4,1.0,0
+TKT-9072,ACC-1159,Billing,2.8,2.0,0
+TKT-9073,ACC-1131,Onboarding,1.2,3.0,0
+TKT-9074,ACC-1108,Permissions / Seats,55.3,3.0,1
+TKT-9075,ACC-1243,Onboarding,6.7,3.0,0
+TKT-9076,ACC-1016,Billing,3.2,3.0,0
+TKT-9077,ACC-1013,Billing,34.5,5.0,0
+TKT-9078,ACC-1119,Onboarding,12.6,2.0,0
+TKT-9079,ACC-1008,Onboarding,44.3,4.0,0
+TKT-9080,ACC-1085,Bug / Technical,3.4,5.0,0
+TKT-9081,ACC-1142,Permissions / Seats,50.9,4.0,1
+TKT-9082,ACC-1101,Permissions / Seats,2.3,3.0,0
+TKT-9083,ACC-1050,Onboarding,3.3,2.0,0
+TKT-9084,ACC-1071,Onboarding,0.0,2.0,0
+TKT-9085,ACC-1151,Permissions / Seats,26.6,4.0,0
+TKT-9086,ACC-1237,Billing,5.2,3.0,0
+TKT-9087,ACC-1195,Onboarding,94.7,1.0,1
+TKT-9088,ACC-1136,Permissions / Seats,2.5,,0
+TKT-9089,ACC-1034,Billing,19.6,4.0,0
+TKT-9090,ACC-1060,Billing,56.2,5.0,1
+TKT-9091,ACC-1110,Bug / Technical,4.1,3.0,0
+TKT-9092,ACC-1061,Bug / Technical,7.9,,0
+TKT-9093,ACC-1172,Permissions / Seats,37.8,2.0,0
+TKT-9094,ACC-1091,Bug / Technical,60.7,2.0,1
+TKT-9095,ACC-1208,Onboarding,16.1,5.0,0
+TKT-9096,ACC-1067,Permissions / Seats,12.5,5.0,0
+TKT-9097,ACC-1124,Permissions / Seats,27.9,3.0,0
+TKT-9098,ACC-1178,Onboarding,18.2,2.0,0
+TKT-9099,ACC-1051,Permissions / Seats,4.9,3.0,0
+TKT-9100,ACC-1190,Onboarding,46.9,5.0,0
+TKT-9101,ACC-1146,Billing,1.6,5.0,0
+TKT-9102,ACC-1161,Onboarding,5.4,3.0,0
+TKT-9103,ACC-1113,Bug / Technical,26.0,1.0,0
+TKT-9104,ACC-1233,Bug / Technical,16.1,4.0,0
+TKT-9105,ACC-1192,Onboarding,16.8,4.0,0
+TKT-9106,ACC-1048,Bug / Technical,3.3,3.0,0
+TKT-9107,ACC-1138,Billing,48.8,4.0,1
+TKT-9108,ACC-1225,Permissions / Seats,6.8,,0
+TKT-9109,ACC-1069,Onboarding,27.7,2.0,0
+TKT-9110,ACC-1134,Onboarding,0.5,4.0,0
+TKT-9111,ACC-1188,Permissions / Seats,16.5,4.0,0
+TKT-9112,ACC-1068,Onboarding,19.1,4.0,0
+TKT-9113,ACC-1129,Onboarding,75.8,5.0,1
+TKT-9114,ACC-1138,Permissions / Seats,45.2,4.0,0
+TKT-9115,ACC-1044,Bug / Technical,101.8,4.0,1
+TKT-9116,ACC-1044,Permissions / Seats,7.1,2.0,0
+TKT-9117,ACC-1140,Onboarding,42.8,4.0,0
+TKT-9118,ACC-1044,Billing,9.9,2.0,0
+TKT-9119,ACC-1237,Billing,4.0,1.0,0
+TKT-9120,ACC-1130,Permissions / Seats,44.5,3.0,0
+TKT-9121,ACC-1176,Permissions / Seats,25.4,4.0,0
+TKT-9122,ACC-1099,Permissions / Seats,51.3,,1
+TKT-9123,ACC-1074,Billing,8.0,4.0,0
+TKT-9124,ACC-1121,Permissions / Seats,19.1,5.0,0
+TKT-9125,ACC-1177,Permissions / Seats,20.6,3.0,0
+TKT-9126,ACC-1099,Permissions / Seats,8.3,4.0,0
+TKT-9127,ACC-1070,Bug / Technical,49.0,,1
+TKT-9128,ACC-1035,Onboarding,4.9,3.0,0
+TKT-9129,ACC-1135,Bug / Technical,39.3,5.0,0
+TKT-9130,ACC-1169,Billing,79.8,4.0,1
+TKT-9131,ACC-1131,Onboarding,6.3,2.0,0
+TKT-9132,ACC-1063,Billing,9.2,4.0,0
+TKT-9133,ACC-1061,Billing,17.8,2.0,0
+TKT-9134,ACC-1094,Billing,104.2,1.0,1
+TKT-9135,ACC-1086,Bug / Technical,2.3,2.0,0
+TKT-9136,ACC-1050,Billing,6.7,2.0,0
+TKT-9137,ACC-1235,Permissions / Seats,19.2,3.0,0
+TKT-9138,ACC-1082,Permissions / Seats,2.2,5.0,0
+TKT-9139,ACC-1062,Permissions / Seats,43.0,3.0,0
+TKT-9140,ACC-1151,Bug / Technical,4.9,5.0,0
+TKT-9141,ACC-1200,Billing,1.2,4.0,0
+TKT-9142,ACC-1116,Onboarding,8.2,1.0,0
+TKT-9143,ACC-1166,Onboarding,50.3,2.0,1
+TKT-9144,ACC-1023,Billing,4.6,,0
+TKT-9145,ACC-1133,Permissions / Seats,1.9,4.0,0
+TKT-9146,ACC-1016,Bug / Technical,10.9,,0
+TKT-9147,ACC-1034,Permissions / Seats,46.7,3.0,0
+TKT-9148,ACC-1147,Billing,6.4,4.0,0
+TKT-9149,ACC-1051,Bug / Technical,36.9,5.0,0
+TKT-9150,ACC-1009,Bug / Technical,35.9,,0
+TKT-9151,ACC-1044,Billing,8.5,1.0,0
+TKT-9152,ACC-1193,Onboarding,16.1,,0
+TKT-9153,ACC-1146,Permissions / Seats,7.9,3.0,0
+TKT-9154,ACC-1095,Onboarding,6.9,5.0,0
+TKT-9155,ACC-1243,Bug / Technical,21.5,4.0,0
+TKT-9156,ACC-1096,Onboarding,81.1,4.0,1
+TKT-9157,ACC-1219,Bug / Technical,11.5,3.0,0
+TKT-9158,ACC-1086,Bug / Technical,95.5,5.0,1
+TKT-9159,ACC-1006,Permissions / Seats,13.8,2.0,0
+TKT-9160,ACC-1027,Onboarding,24.0,3.0,0
+TKT-9161,ACC-1068,Bug / Technical,12.0,4.0,0
+TKT-9162,ACC-1046,Bug / Technical,4.4,4.0,0
+TKT-9163,ACC-1039,Permissions / Seats,1.1,3.0,0
+TKT-9164,ACC-1095,Onboarding,60.0,4.0,1
+TKT-9165,ACC-1243,Billing,9.0,3.0,0
+TKT-9166,ACC-1050,Permissions / Seats,71.8,4.0,1
+TKT-9167,ACC-1058,Onboarding,13.8,4.0,0
+TKT-9168,ACC-1248,Bug / Technical,0.1,4.0,0
+TKT-9169,ACC-1050,Permissions / Seats,18.8,5.0,0
+TKT-9170,ACC-1207,Permissions / Seats,52.6,4.0,1
+TKT-9171,ACC-1155,Permissions / Seats,24.5,2.0,0
+TKT-9172,ACC-1231,Bug / Technical,44.1,4.0,0
+TKT-9173,ACC-1139,Permissions / Seats,17.7,1.0,0
+TKT-9174,ACC-1148,Permissions / Seats,5.5,2.0,0
+TKT-9175,ACC-1056,Permissions / Seats,12.4,5.0,0
+TKT-9176,ACC-1143,Onboarding,23.1,3.0,0
+TKT-9177,ACC-1167,Bug / Technical,46.1,3.0,0
+TKT-9178,ACC-1246,Billing,3.3,,0
+TKT-9179,ACC-1024,Permissions / Seats,55.3,2.0,1
+TKT-9180,ACC-1039,Onboarding,1.0,1.0,0
+TKT-9181,ACC-1004,Permissions / Seats,0.2,1.0,0
+TKT-9182,ACC-1197,Onboarding,6.9,2.0,0
+TKT-9183,ACC-1020,Onboarding,31.0,4.0,0
+TKT-9184,ACC-1228,Billing,3.0,5.0,0
+TKT-9185,ACC-1091,Bug / Technical,63.2,4.0,1
+TKT-9186,ACC-1072,Onboarding,31.2,2.0,0
+TKT-9187,ACC-1243,Billing,4.6,4.0,0
+TKT-9188,ACC-1180,Billing,6.0,1.0,0
+TKT-9189,ACC-1136,Onboarding,4.2,4.0,0
+TKT-9190,ACC-1222,Billing,18.4,4.0,0
+TKT-9191,ACC-1188,Onboarding,32.2,1.0,0
+TKT-9192,ACC-1159,Bug / Technical,5.5,5.0,0
+TKT-9193,ACC-1080,Bug / Technical,6.4,5.0,0
+TKT-9194,ACC-1246,Billing,13.1,3.0,0
+TKT-9195,ACC-1179,Bug / Technical,0.8,4.0,0
+TKT-9196,ACC-1236,Onboarding,74.9,4.0,1
+TKT-9197,ACC-1241,Onboarding,2.7,2.0,0
+TKT-9198,ACC-1137,Bug / Technical,14.3,2.0,0
+TKT-9199,ACC-1089,Billing,19.1,4.0,0
+TKT-9200,ACC-1236,Permissions / Seats,11.2,,0
+TKT-9201,ACC-1249,Permissions / Seats,46.4,4.0,0
+TKT-9202,ACC-1030,Permissions / Seats,10.2,4.0,0
+TKT-9203,ACC-1159,Bug / Technical,10.3,4.0,0
+TKT-9204,ACC-1150,Onboarding,21.6,3.0,0
+TKT-9205,ACC-1187,Billing,15.2,1.0,0
+TKT-9206,ACC-1243,Permissions / Seats,23.7,3.0,0
+TKT-9207,ACC-1063,Billing,5.0,,0
+TKT-9208,ACC-1243,Bug / Technical,15.5,5.0,0
+TKT-9209,ACC-1160,Permissions / Seats,12.1,,0
+TKT-9210,ACC-1020,Onboarding,12.1,2.0,0
+TKT-9211,ACC-1127,Permissions / Seats,8.7,4.0,0
+TKT-9212,ACC-1033,Bug / Technical,14.6,4.0,0
+TKT-9213,ACC-1239,Billing,11.1,2.0,0
+TKT-9214,ACC-1190,Billing,106.3,2.0,1
+TKT-9215,ACC-1226,Billing,53.0,5.0,1
+TKT-9216,ACC-1150,Billing,5.8,4.0,0
+TKT-9217,ACC-1099,Bug / Technical,1.3,4.0,0
+TKT-9218,ACC-1107,Billing,2.1,2.0,0
+TKT-9219,ACC-1236,Billing,8.2,4.0,0
+TKT-9220,ACC-1037,Bug / Technical,17.6,1.0,0
+TKT-9221,ACC-1221,Onboarding,17.5,2.0,0
+TKT-9222,ACC-1105,Onboarding,13.0,4.0,0
+TKT-9223,ACC-1147,Billing,58.9,3.0,1
+TKT-9224,ACC-1166,Permissions / Seats,45.0,,0
+TKT-9225,ACC-1020,Onboarding,56.8,3.0,1
+TKT-9226,ACC-1037,Bug / Technical,3.8,1.0,0
+TKT-9227,ACC-1040,Bug / Technical,3.9,1.0,0
+TKT-9228,ACC-1194,Permissions / Seats,32.1,4.0,0
+TKT-9229,ACC-1019,Bug / Technical,3.1,2.0,0
+TKT-9230,ACC-1152,Billing,30.1,2.0,0
+TKT-9231,ACC-1026,Bug / Technical,2.0,3.0,0
+TKT-9232,ACC-1191,Billing,18.4,2.0,0
+TKT-9233,ACC-1244,Billing,1.6,4.0,0
+TKT-9234,ACC-1103,Bug / Technical,7.7,3.0,0
+TKT-9235,ACC-1053,Billing,8.3,1.0,0
+TKT-9236,ACC-1111,Bug / Technical,36.7,5.0,0
+TKT-9237,ACC-1172,Billing,2.7,3.0,0
+TKT-9238,ACC-1181,Onboarding,29.0,4.0,0
+TKT-9239,ACC-1159,Billing,7.7,1.0,0
+TKT-9240,ACC-1145,Billing,20.3,4.0,0
+TKT-9241,ACC-1157,Permissions / Seats,55.1,3.0,1
+TKT-9242,ACC-1054,Billing,35.0,3.0,0
+TKT-9243,ACC-1051,Bug / Technical,39.8,3.0,0
+TKT-9244,ACC-1232,Onboarding,80.9,,1
+TKT-9245,ACC-1144,Bug / Technical,2.5,2.0,0
+TKT-9246,ACC-1215,Bug / Technical,70.7,,1
+TKT-9247,ACC-1156,Billing,65.8,,1
+TKT-9248,ACC-1113,Bug / Technical,19.9,3.0,0
+TKT-9249,ACC-1142,Permissions / Seats,45.9,3.0,0
+TKT-9250,ACC-1172,Onboarding,0.4,3.0,0
+TKT-9251,ACC-1046,Permissions / Seats,18.0,,0
+TKT-9252,ACC-1115,Onboarding,14.5,4.0,0
+TKT-9253,ACC-1180,Permissions / Seats,97.1,4.0,1
+TKT-9254,ACC-1021,Bug / Technical,7.1,1.0,0
+TKT-9255,ACC-1018,Onboarding,18.1,5.0,0
+TKT-9256,ACC-1040,Onboarding,4.7,1.0,0
+TKT-9257,ACC-1147,Permissions / Seats,18.6,1.0,0
+TKT-9258,ACC-1059,Onboarding,39.2,3.0,0
+TKT-9259,ACC-1109,Bug / Technical,29.4,3.0,0
+TKT-9260,ACC-1033,Billing,0.1,5.0,0
+TKT-9261,ACC-1062,Permissions / Seats,1.3,5.0,0
+TKT-9262,ACC-1004,Bug / Technical,26.0,2.0,0
+TKT-9263,ACC-1201,Permissions / Seats,23.2,3.0,0
+TKT-9264,ACC-1116,Onboarding,16.8,5.0,0
+TKT-9265,ACC-1043,Billing,6.6,4.0,0
+TKT-9266,ACC-1131,Onboarding,0.3,2.0,0
+TKT-9267,ACC-1233,Bug / Technical,37.0,3.0,0
+TKT-9268,ACC-1206,Billing,22.7,4.0,0
+TKT-9269,ACC-1221,Bug / Technical,35.3,,0
+TKT-9270,ACC-1101,Onboarding,32.3,4.0,0
+TKT-9271,ACC-1090,Billing,17.3,1.0,0
+TKT-9272,ACC-1079,Onboarding,12.3,4.0,0
+TKT-9273,ACC-1076,Permissions / Seats,2.2,2.0,0
+TKT-9274,ACC-1229,Billing,15.1,5.0,0
+TKT-9275,ACC-1034,Billing,15.3,3.0,0
+TKT-9276,ACC-1212,Billing,6.5,2.0,0
+TKT-9277,ACC-1229,Onboarding,49.4,3.0,1
+TKT-9278,ACC-1211,Permissions / Seats,26.2,2.0,0
+TKT-9279,ACC-1156,Permissions / Seats,3.4,2.0,0
+TKT-9280,ACC-1213,Billing,63.7,4.0,1
+TKT-9281,ACC-1007,Bug / Technical,20.7,5.0,0
+TKT-9282,ACC-1204,Billing,7.7,5.0,0
+TKT-9283,ACC-1127,Bug / Technical,70.1,3.0,1
+TKT-9284,ACC-1239,Bug / Technical,15.0,1.0,0
+TKT-9285,ACC-1021,Onboarding,43.8,3.0,0
+TKT-9286,ACC-1232,Permissions / Seats,23.9,3.0,0
+TKT-9287,ACC-1143,Permissions / Seats,6.4,2.0,0
+TKT-9288,ACC-1025,Billing,30.1,5.0,0
+TKT-9289,ACC-1127,Billing,7.8,,0
+TKT-9290,ACC-1009,Bug / Technical,9.5,1.0,0
+TKT-9291,ACC-1020,Bug / Technical,12.4,5.0,0
+TKT-9292,ACC-1132,Bug / Technical,11.5,4.0,0
+TKT-9293,ACC-1203,Onboarding,22.1,2.0,0
+TKT-9294,ACC-1027,Onboarding,36.0,4.0,0
+TKT-9295,ACC-1065,Permissions / Seats,13.6,2.0,0
+TKT-9296,ACC-1097,Onboarding,17.0,1.0,0
+TKT-9297,ACC-1135,Bug / Technical,2.7,,0
+TKT-9298,ACC-1000,Billing,17.9,4.0,0
+TKT-9299,ACC-1159,Bug / Technical,5.2,2.0,0
+TKT-9300,ACC-1124,Permissions / Seats,9.5,3.0,0
+TKT-9301,ACC-1240,Permissions / Seats,10.2,,0
+TKT-9302,ACC-1075,Bug / Technical,18.5,3.0,0
+TKT-9303,ACC-1123,Billing,32.5,,0
+TKT-9304,ACC-1020,Billing,15.1,5.0,0
+TKT-9305,ACC-1229,Billing,1.7,3.0,0
+TKT-9306,ACC-1208,Onboarding,64.7,4.0,1
+TKT-9307,ACC-1088,Onboarding,5.8,4.0,0
+TKT-9308,ACC-1115,Onboarding,14.4,5.0,0
+TKT-9309,ACC-1214,Billing,72.7,3.0,1
+TKT-9310,ACC-1073,Bug / Technical,64.0,1.0,1
+TKT-9311,ACC-1058,Billing,20.4,2.0,0
+TKT-9312,ACC-1060,Bug / Technical,29.3,4.0,0
+TKT-9313,ACC-1176,Onboarding,44.5,5.0,0
+TKT-9314,ACC-1052,Bug / Technical,8.5,5.0,0
+TKT-9315,ACC-1022,Onboarding,29.3,4.0,0
+TKT-9316,ACC-1041,Bug / Technical,8.1,1.0,0
+TKT-9317,ACC-1246,Onboarding,32.5,1.0,0
+TKT-9318,ACC-1218,Bug / Technical,12.0,5.0,0
+TKT-9319,ACC-1238,Bug / Technical,7.7,4.0,0
+TKT-9320,ACC-1069,Billing,42.0,5.0,0
+TKT-9321,ACC-1110,Onboarding,4.3,2.0,0
+TKT-9322,ACC-1122,Permissions / Seats,25.6,3.0,0
+TKT-9323,ACC-1130,Onboarding,0.3,,0
+TKT-9324,ACC-1006,Onboarding,14.9,2.0,0
+TKT-9325,ACC-1149,Permissions / Seats,47.8,1.0,0
+TKT-9326,ACC-1009,Billing,39.0,4.0,0
+TKT-9327,ACC-1068,Permissions / Seats,17.7,4.0,0
+TKT-9328,ACC-1073,Billing,10.4,,0
+TKT-9329,ACC-1168,Onboarding,6.1,,0
+TKT-9330,ACC-1224,Permissions / Seats,3.9,4.0,0
+TKT-9331,ACC-1174,Permissions / Seats,1.5,1.0,0
+TKT-9332,ACC-1108,Bug / Technical,8.6,3.0,0
+TKT-9333,ACC-1131,Permissions / Seats,3.9,5.0,0
+TKT-9334,ACC-1128,Onboarding,31.9,3.0,0
+TKT-9335,ACC-1036,Billing,0.0,,0
+TKT-9336,ACC-1239,Billing,39.8,4.0,0
+TKT-9337,ACC-1229,Permissions / Seats,5.9,1.0,0
+TKT-9338,ACC-1060,Permissions / Seats,46.5,4.0,0
+TKT-9339,ACC-1028,Permissions / Seats,29.2,4.0,0
+TKT-9340,ACC-1041,Bug / Technical,4.9,1.0,0
+TKT-9341,ACC-1157,Bug / Technical,24.9,3.0,0
+TKT-9342,ACC-1007,Permissions / Seats,96.0,4.0,1
+TKT-9343,ACC-1025,Billing,12.8,2.0,0
+TKT-9344,ACC-1162,Permissions / Seats,9.5,3.0,0
+TKT-9345,ACC-1036,Onboarding,29.5,4.0,0
+TKT-9346,ACC-1017,Onboarding,34.5,5.0,0
+TKT-9347,ACC-1005,Bug / Technical,18.2,4.0,0
+TKT-9348,ACC-1176,Permissions / Seats,1.4,,0
+TKT-9349,ACC-1090,Onboarding,0.4,,0
+TKT-9350,ACC-1071,Billing,65.7,3.0,1
+TKT-9351,ACC-1159,Onboarding,19.6,2.0,0
+TKT-9352,ACC-1042,Permissions / Seats,8.6,5.0,0
+TKT-9353,ACC-1130,Billing,20.3,2.0,0
+TKT-9354,ACC-1120,Onboarding,18.6,5.0,0
+TKT-9355,ACC-1168,Billing,0.7,4.0,0
+TKT-9356,ACC-1155,Onboarding,2.4,3.0,0
+TKT-9357,ACC-1168,Permissions / Seats,10.7,4.0,0
+TKT-9358,ACC-1053,Bug / Technical,99.7,4.0,1
+TKT-9359,ACC-1035,Billing,9.9,,0
+TKT-9360,ACC-1133,Billing,23.7,2.0,0
+TKT-9361,ACC-1014,Onboarding,1.5,,0
+TKT-9362,ACC-1113,Permissions / Seats,10.3,1.0,0
+TKT-9363,ACC-1156,Bug / Technical,10.5,5.0,0
+TKT-9364,ACC-1205,Permissions / Seats,28.8,,0
+TKT-9365,ACC-1163,Bug / Technical,7.9,3.0,0
+TKT-9366,ACC-1248,Billing,60.0,1.0,1
+TKT-9367,ACC-1139,Onboarding,3.1,5.0,0
+TKT-9368,ACC-1111,Permissions / Seats,49.2,5.0,1
+TKT-9369,ACC-1061,Bug / Technical,3.0,3.0,0
+TKT-9370,ACC-1168,Permissions / Seats,47.0,4.0,0
+TKT-9371,ACC-1202,Onboarding,15.3,5.0,0
+TKT-9372,ACC-1080,Bug / Technical,112.5,2.0,1
+TKT-9373,ACC-1018,Onboarding,2.1,4.0,0
+TKT-9374,ACC-1002,Bug / Technical,23.2,3.0,0
+TKT-9375,ACC-1158,Billing,85.3,2.0,1
+TKT-9376,ACC-1165,Permissions / Seats,19.5,5.0,0
+TKT-9377,ACC-1030,Bug / Technical,67.2,3.0,1
+TKT-9378,ACC-1005,Onboarding,3.6,,0
+TKT-9379,ACC-1163,Onboarding,9.4,4.0,0
+TKT-9380,ACC-1099,Billing,8.4,4.0,0
+TKT-9381,ACC-1104,Onboarding,18.2,3.0,0
+TKT-9382,ACC-1065,Bug / Technical,12.0,3.0,0
+TKT-9383,ACC-1179,Onboarding,0.7,5.0,0
+TKT-9384,ACC-1186,Bug / Technical,24.5,4.0,0
+TKT-9385,ACC-1013,Permissions / Seats,10.5,5.0,0
+TKT-9386,ACC-1022,Billing,70.8,3.0,1
+TKT-9387,ACC-1138,Billing,7.7,2.0,0
+TKT-9388,ACC-1150,Bug / Technical,33.5,1.0,0
+TKT-9389,ACC-1036,Billing,18.3,5.0,0
+TKT-9390,ACC-1039,Billing,52.8,3.0,1
+TKT-9391,ACC-1170,Onboarding,5.8,4.0,0
+TKT-9392,ACC-1113,Permissions / Seats,2.6,3.0,0
+TKT-9393,ACC-1029,Onboarding,3.9,3.0,0
+TKT-9394,ACC-1152,Bug / Technical,2.3,4.0,0
+TKT-9395,ACC-1018,Permissions / Seats,25.0,4.0,0
+TKT-9396,ACC-1057,Bug / Technical,8.9,,0
+TKT-9397,ACC-1178,Billing,40.5,2.0,0
+TKT-9398,ACC-1055,Permissions / Seats,18.0,4.0,0
+TKT-9399,ACC-1015,Onboarding,64.8,1.0,1
